@@ -2,9 +2,9 @@ package entities;
 
 public abstract class Person {
 
-    private String nationalId;
-    private String fullName;
-    private String email;
+    private final String nationalId;
+    private final String fullName;
+    private final String email;
 
     public Person(String nationalId, String fullName, String email) {
         this.nationalId = nationalId.trim().toUpperCase();

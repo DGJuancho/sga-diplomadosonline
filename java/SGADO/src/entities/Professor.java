@@ -1,8 +1,8 @@
 package entities;
 
 public class Professor extends Person {
-    private String specialty;
-    private String assignedSubject;
+    private final String specialty;
+    private final String assignedSubject;
 
     public Professor(String nationalId, String fullName, String email, String specialty, String assignedSubject) {
         super(nationalId, fullName, email);

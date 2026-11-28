@@ -16,12 +16,20 @@ public class Student extends Person {
             String nationalId,
             String fullName,
             String email,
+            AcademicProgram program) {
+        this(nationalId, fullName, email, program, null);
+    }
+
+    public Student(
+            String nationalId,
+            String fullName,
+            String email,
             AcademicProgram program,
             List<Double> gradesList) {
         super(nationalId, fullName, email);
 
         if (program == null) {
-            throw new IllegalArgumentException("El programa académico no puede ser nulo.");
+            throw new IllegalArgumentException("El programa académico no puede estar vacío.");
         }
         this.program = program;
 
@@ -43,7 +51,7 @@ public class Student extends Person {
         return program.getProgramName();
     }
 
-    public List<Double> getGradesLis() {
+    public List<Double> getGradesList() {
         return gradesList;
     }
 
@@ -64,6 +72,15 @@ public class Student extends Person {
         for (int i = gradesList.size() - 1; i >= 0; i--) {
             if (gradesList.get(i) != null) {
                 gradesList.set(i, null);
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public boolean hasAvailableGradeSlot() {
+        for (Double grade : gradesList) {
+            if (grade == null) {
                 return true;
             }
         }
