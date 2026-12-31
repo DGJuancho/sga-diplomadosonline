@@ -1,1 +1,3 @@
 P101, Pedro Pérez, pepepe@gmail.com, Backend, C++
+P202, Juan de los Palotes, juancho.palotes@gmail.com, Frontend, Javascript
+10212, asdkasjdamd, juanchomew, Fisica, Calculos

@@ -1,1 +1,3 @@
 V13109788, Juan Núñez, juancho@gmail.com, Diplomado, 15, 15, 20
+V-121315, Pedro Pérez, pepeperez@hotmail.com, Curso, 15, 9, 7
+V101010, Ana Zamora, anitazamora@gmail.com, Bootcamp, 20, 20, 14

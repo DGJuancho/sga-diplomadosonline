@@ -1,9 +1,19 @@
 === REPORTE DE CERTIFICADOS PENDIENTES ===
-Total de graduandos en cola: 1
+Total de graduandos en cola: 3
 
 1. [V13109788] Juan Núñez
    - Programa: Diplomado
    - Promedio final: 16.7
+   / Estatus: APROBADO
+
+2. [V-121315] Pedro Pérez
+   - Programa: Curso
+   - Promedio final: 10.3
+   / Estatus: APROBADO
+
+3. [V101010] Ana Zamora
+   - Programa: Bootcamp
+   - Promedio final: 18
    / Estatus: APROBADO
 
 =========================================
