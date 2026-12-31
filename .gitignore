@@ -71,5 +71,5 @@ coverage/
 *.zip
 *.tar.gz
 
-# ░░ Archivos txt generados por la app
-# *.txt
+░░ Archivos txt generados por la app
+*.txt
